@@ -178,3 +178,10 @@ public void processOrder(Order order) {
 
 ### Trace UI
 Jaeger UI: http://jaeger:16686
+
+
+## 🖥 Cross Platform
+Behavior may differ on Linux / macOS / Windows.
+Platform-specific bugs can be reported.
+## 📄 License
+MIT
